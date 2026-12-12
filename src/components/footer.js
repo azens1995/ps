@@ -40,6 +40,14 @@ const StyledSocialLinks = styled.div`
   }
 `;
 
+const StyledPrivacyLink = styled.a`
+  padding: 12px;
+  color: var(--light-slate);
+  font: var(--fz-xs) / 1.5 var(--font-mono);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+`;
+
 const StyledCredit = styled.div`
   color: var(--light-slate);
   font-family: var(--font-mono);
@@ -103,6 +111,8 @@ const Footer = () => {
             ))}
         </ul>
       </StyledSocialLinks>
+
+      <StyledPrivacyLink href="/pasal-qr/privacy/">Pasal QR privacy policy</StyledPrivacyLink>
 
       <StyledCredit tabindex="-1">
         <a href="https://github.com/bchiang7/v4">
